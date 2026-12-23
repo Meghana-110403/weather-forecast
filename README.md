@@ -2,7 +2,7 @@
 
 A responsive weather forecast web application that displays real-time weather conditions and a 5-day forecast for any city in the world, or your current location.
 
-🔗 **Live Demo**: [View App](https://abcdefghi-lmopqrstuvwxyz.github.io/weather-forecast/)
+🔗 **Live Demo**: [View App](https://meghana-110403.github.io/weather-forecast/)
 
 ---
 
